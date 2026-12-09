@@ -4,8 +4,8 @@ Research group at the University of Hull led by [Shane Lindsay](https://shanelin
 
 ## Core Software & Data Infrastructure
 
-- **[`neuroresp`](https://github.com/brain-body-cognition/neuroresp)** — Open-source Python toolkit for measuring and modelling human breathing in neuroimaging and physiology, including belt-free respiratory extraction and denoising for fMRI, MEG, and fNIRS recordings.
-- **[`phrenic`](https://github.com/brain-body-cognition/phrenic)** ([documentation & simulator](https://brain-body-cognition.github.io/phrenic/)) — Mechanistic lung, chest-wall, and multi-sensor forward modelling of human breathing in Python, built for sensor identifiability benchmarks, interactive physiology exploration, and simulation-based Bayesian inference.
+- **[`phrenic`](https://github.com/brain-body-cognition/phrenic)** ([documentation & simulator](https://brain-body-cognition.github.io/phrenic/)) — Direct respiratory landmark, pause, and event detection with HTML visual QC, alongside mechanistic lung, chest-wall, and multi-sensor forward modelling and simulation-based Bayesian inference in Python.
+- **[`neuroresp`](https://github.com/brain-body-cognition/neuroresp)** — Open-source Python toolkit for recovering breathing indirectly from brain scans and pulse sensors (fMRI, MEG, fNIRS, and PPG) and removing respiratory artefacts from neuroimaging data.
 - **[`HARP`](https://github.com/brain-body-cognition/harp)** ([public dataset](https://huggingface.co/datasets/brain-body-cognition/harp-public)) — *Harmonised Archive of Respiratory Physiology*: a multi-cohort DuckDB, Parquet, and BIDS-physio archive with streaming readers and dataset adapters for cross-cohort respiratory physiology.
 
 ## Reproducible Research Compendiums
