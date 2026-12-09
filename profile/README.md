@@ -1,8 +1,8 @@
-# Brain, Body & Cognition Group
+# Brain, Body & Cognition
 
-Research group at the University of Hull led by [Shane Lindsay](https://shanelindsay.github.io/).
+Research programme at the University of Hull led by [Shane Lindsay](https://shanelindsay.github.io/).
 
-[Group Website](https://brain-body-cognition.github.io/) | [Papers](https://brain-body-cognition.github.io/papers/)
+[Website](https://brain-body-cognition.github.io/) | [Papers](https://brain-body-cognition.github.io/papers/)
 
 ## Software and data
 
