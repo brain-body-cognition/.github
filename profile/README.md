@@ -8,6 +8,6 @@ Research group at the University of Hull led by [Shane Lindsay](https://shanelin
 - **[`neuroresp`](https://github.com/brain-body-cognition/neuroresp)** — Open-source Python toolkit for recovering breathing indirectly from brain scans and pulse sensors (fMRI, MEG, fNIRS, and PPG) and removing respiratory artefacts from neuroimaging data.
 - **[`HARP`](https://github.com/brain-body-cognition/harp)** ([public dataset](https://huggingface.co/datasets/brain-body-cognition/harp-public)) — *Harmonised Archive of Respiratory Physiology*: a multi-cohort DuckDB, Parquet, and BIDS-physio archive with streaming readers and dataset adapters for cross-cohort respiratory physiology.
 
-## Reproducible Research Compendiums
+## Papers & Reproducible Compendiums
 
-Alongside our core tools and archives, this organisation hosts clean, executable Quarto (`.qmd`) analysis companions and open data releases for empirical and methodological studies, archived with persistent Zenodo DOIs as manuscripts reach public milestones.
+Working papers, preprints, and open web editions of published articles are hosted at **[brain-body-cognition.github.io/papers](https://brain-body-cognition.github.io/papers/)** ([source](https://github.com/brain-body-cognition/papers)), pairing screen-native HTML reading views with archival PDFs, plain Markdown, interactive explainers, and executable Quarto (`.qmd`) companions archived with persistent Zenodo DOIs.
