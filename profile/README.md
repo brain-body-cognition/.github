@@ -18,6 +18,6 @@ Recover breathing indirectly from fMRI, MEG, fNIRS and PPG, and remove respirato
 
 The Harmonised Archive of Respiratory Physiology brings together respiratory cohorts in a [public dataset](https://huggingface.co/datasets/brain-body-cognition/harp-public).
 
-<a href="https://brain-body-cognition.github.io/#hera"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/brain-body-cognition/brain-body-cognition.github.io/main/assets/logos/hera-lockup-dark.svg"><img src="https://raw.githubusercontent.com/brain-body-cognition/brain-body-cognition.github.io/main/assets/logos/hera-lockup-light.svg" height="36" alt="HERA"></picture></a>
+<a href="https://github.com/brain-body-cognition/hera"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/brain-body-cognition/brain-body-cognition.github.io/main/assets/logos/hera-lockup-dark.svg"><img src="https://raw.githubusercontent.com/brain-body-cognition/brain-body-cognition.github.io/main/assets/logos/hera-lockup-light.svg" height="36" alt="HERA"></picture></a>
 
-The Harmonised Eye-tracking & Reading Archive brings together reading eye-movement corpora and lexical norms. Its public release is in preparation.
+The Harmonised Eye-tracking & Reading Archive brings together eye-tracking data from reading studies and lexical norms in a [public dataset](https://huggingface.co/datasets/brain-body-cognition/hera).
